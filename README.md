@@ -39,7 +39,7 @@ La app **no se conecta a Neon directamente**: habla con la API del backend (que 
  Link:   `https://github.com/samuelnunezgonzalez19-blip/kitsana-app/releases/tag/v1.2.0`
 
 ## Descargas de Kitsana
-Proyecto (ZIP): 
+Proyecto (ZIP): https://github.com/samuelnunezgonzalez19-blip/kitsana-app/raw/refs/heads/main/kitsana_app.zip
 APK: 
 
 

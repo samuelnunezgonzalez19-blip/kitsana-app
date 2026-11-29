@@ -34,3 +34,6 @@ La app **no se conecta a Neon directamente**: habla con la API del backend (que 
 | Linux / Windows / macOS / web | `http://localhost:3000/api/v1` (automática) |
 | Backend en Render (recomendado) | `flutter run --dart-define=API_URL=https://TU-SERVICIO.onrender.com/api/v1` |
 | Celular físico (misma red Wi‑Fi) | `flutter run --dart-define=API_URL=http://TU_IP_LOCAL:3000/api/v1` |
+
+## Descargar APK
+ Link:   `https://github.com/samuelnunezgonzalez19-blip/kitsana-app/releases/tag/v1.2.0`
